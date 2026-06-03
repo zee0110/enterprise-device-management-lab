@@ -1,0 +1,9 @@
+Group,Scope,Description,OU (DN),Member Count
+GG-Doctors,Global,All medical officers — SDPR clinician access,"OU=Groups,OU=SVHNS,DC=svhns,DC=health,DC=nsw",60
+GG-Nurses,Global,All nursing staff — SDPR nurse worklist access,"OU=Groups,OU=SVHNS,DC=svhns,DC=health,DC=nsw",120
+GG-Admins,Global,Patient admin / clerical — PAS access,"OU=Groups,OU=SVHNS,DC=svhns,DC=health,DC=nsw",40
+GG-AlliedHealths,Global,Allied health practitioners,"OU=Groups,OU=SVHNS,DC=svhns,DC=health,DC=nsw",20
+GG-WoW-Devices,Global,Workstation-on-Wheels computer accounts,"OU=Devices,OU=SVHNS,DC=svhns,DC=health,DC=nsw",-
+DL-Clinical-Share-RW,DomainLocal,Read/Write to Clinical share,"OU=Groups,OU=SVHNS,DC=svhns,DC=health,DC=nsw",-
+DL-Admin-Share-RW,DomainLocal,Read/Write to Admin share,"OU=Groups,OU=SVHNS,DC=svhns,DC=health,DC=nsw",-
+DL-Clinical-Share-RO,DomainLocal,Read-only to Clinical share,"OU=Groups,OU=SVHNS,DC=svhns,DC=health,DC=nsw",-

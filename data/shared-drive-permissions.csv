@@ -1,0 +1,11 @@
+Share Path,Security Group,Permission,Notes
+\\svhns\Clinical,GG-Doctors,Modify,Clinical documents & shared clinical resources
+\\svhns\Clinical,GG-Nurses,Modify,Clinical documents
+\\svhns\Clinical,GG-AlliedHealths,Read & Execute,Reference only
+\\svhns\Clinical,GG-Admins,No Access,Segregation of duties
+\\svhns\Admin,GG-Admins,Modify,Patient admin / clerical files
+\\svhns\Admin,GG-Doctors,Read & Execute,Forms reference
+\\svhns\Admin,GG-Nurses,No Access,Least privilege
+\\svhns\Admin\Payroll,Domain Admins,Full Control,Restricted
+\\svhns\Clinical\Handover,GG-Nurses,Modify,Shift handover
+\\svhns\Clinical\Handover,GG-Doctors,Modify,Shift handover

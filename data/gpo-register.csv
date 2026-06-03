@@ -1,0 +1,11 @@
+GPO Name,Purpose,Linked OU,Config Side,Status
+GPO-Sec-Baseline,"Security hardening (Essential Eight aligned): app control, macro settings, admin restriction",OU=SVHNS,Computer,Enabled
+GPO-USB-Block,Block USB mass storage; allow approved medical peripherals via exception list,OU=SVHNS,Computer,Enabled
+GPO-Password-Policy,"Min length 14, complexity on, lockout after 5 attempts, 90-day expiry",OU=SVHNS,User,Enabled
+GPO-Session-Lock,Auto-lock after inactivity (clinical exception for theatres),OU=SVHNS,User,Enabled
+GPO-Desktop-Shortcuts,"Deploy SDPR client, clinical apps and dept shortcuts to desktop",OU=SVHNS,User,Enabled
+GPO-Drive-Mapping,Map Clinical/Admin shares by security group membership,OU=SVHNS,User,Enabled
+GPO-Printer-Deploy,Deploy department printers by OU,OU=Devices,Computer,Enabled
+GPO-Power-Plan,Always-on power plan for clinical PCs and WoWs,OU=Devices,Computer,Enabled
+GPO-Edge-Config,"Approved browser, proxy, trusted sites incl. SDPR endpoints",OU=SVHNS,User,Enabled
+GPO-Cert-Trust,Push NSWH root/intermediate certificates,OU=SVHNS,Computer,Enabled
